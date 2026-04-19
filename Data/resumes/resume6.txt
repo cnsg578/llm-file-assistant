@@ -1,0 +1,66 @@
+Taylor Brooks
+
+
+Professional Summary
+Visionary Lead NLP Engineer with over 8 years of experience in designing, scaling, and deploying state-of-the-art Natural Language Processing and Generative AI systems. Proven expertise in leading cross-functional teams to build enterprise-grade LLM applications, RAG architectures, and custom text analytics pipelines. Adept at balancing cutting-edge research with practical, cost-effective engineering to drive significant business value and enhance user experiences.
+
+Technical Skills
+Languages: Python, C++, SQL, Bash
+
+NLP & GenAI: Large Language Models (LLMs), Prompt Engineering, RAG, Fine-tuning (LoRA/QLoRA), Transformers, Hugging Face, LangChain, LlamaIndex, NLTK, spaCy
+
+Machine Learning: PyTorch, TensorFlow, Scikit-Learn, Deep Learning, MLOps
+
+Vector Databases: Pinecone, Milvus, Weaviate, Qdrant
+
+Cloud & Infrastructure: AWS (SageMaker, EC2), GCP, Docker, Kubernetes, Ray, CI/CD, MLflow
+
+Leadership: Technical strategy, team mentoring, agile project management, cross-team collaboration
+
+Professional Experience
+Lead NLP Engineer
+[InnovateAI Solutions], [City, State] | [Month, Year] – Present
+
+Spearhead a team of 6 machine learning engineers and data scientists in developing a suite of enterprise-facing Generative AI products.
+
+Architect and deploy a scalable Retrieval-Augmented Generation (RAG) system using LangChain, Pinecone, and custom embedding models, reducing hallucination rates by 40% and improving query response accuracy.
+
+Lead the fine-tuning of open-source LLMs (Llama 3, Mistral) for domain-specific legal and financial text summarization, achieving performance parity with proprietary models at 1/5th of the inference cost.
+
+Establish MLOps best practices for the NLP team, implementing automated evaluation pipelines, model versioning with MLflow, and continuous deployment via Kubernetes.
+
+Collaborate directly with product managers and C-suite stakeholders to define the AI product roadmap and translate business requirements into technical architectures.
+
+Senior Machine Learning Engineer (NLP)
+[DataLinguistics Corp], [City, State] | [Month, Year] – [Month, Year]
+
+Designed and deployed highly concurrent Named Entity Recognition (NER) and sentiment analysis pipelines processing over 10 million documents daily.
+
+Optimized transformer-based model inference times by 60% utilizing model quantization, ONNX Runtime, and TensorRT on NVIDIA GPUs.
+
+Developed an automated data annotation and active learning pipeline that reduced human-in-the-loop labeling costs by 35%.
+
+Mentored junior engineers and led weekly AI reading groups to keep the engineering team updated on the latest NLP research and techniques.
+
+Machine Learning Engineer
+[TechSemantic Inc.], [City, State] | [Month, Year] – [Month, Year]
+
+Built custom text classification models using PyTorch to automatically route customer support tickets, saving the support team an estimated 2,000 hours annually.
+
+Created comprehensive Python APIs using FastAPI to serve NLP models to internal frontend applications.
+
+Selected Projects & Publications
+Open-Source Contribution: Core contributor to a popular open-source NLP library, focusing on optimizing tokenization algorithms for low-resource languages.
+
+Semantic Search Engine Refactor: Led a company-wide initiative to replace legacy keyword search with a dense vector semantic search engine, resulting in a 25% increase in user click-through rates.
+
+Publication: Co-authored a paper on "Efficient Few-Shot Fine-Tuning for Domain-Specific NLP Tasks" presented at a major AI conference.
+
+Education
+Master of Science in Artificial Intelligence
+[University Name], [City, State] | [Graduation Month, Year]
+
+Thesis: Improving Contextual Understanding in Conversational AI Agents
+
+Bachelor of Science in Computer Science
+[University Name], [City, State] | [Graduation Month, Year]
